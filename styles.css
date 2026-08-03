@@ -211,6 +211,23 @@ a {
   line-height: 1.55;
 }
 
+.open-science-note {
+  max-width: 680px;
+  margin: 22px 0 0;
+  padding-left: 18px;
+  border-left: 2px solid var(--blue);
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.open-science-note a {
+  color: var(--blue);
+  font-weight: 750;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .section-title,
 .section-heading-minimal .section-index {
   font-size: clamp(0.78rem, 1vw, 0.92rem);
