@@ -385,32 +385,26 @@ a {
   column-gap: clamp(28px, 7vw, 100px);
 }
 
-.section-heading h2 {
-  max-width: 900px;
-  margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(2.8rem, 5.7vw, 6rem);
-  font-weight: 400;
-  letter-spacing: -0.06em;
-  line-height: 0.98;
-}
-
-.section-heading > p:last-child {
+.section-heading > .section-summary {
   grid-column: 2;
   max-width: 660px;
-  margin: 32px 0 0;
+  margin: 0;
   color: var(--muted);
   font-size: 1.08rem;
 }
 
 .section-heading.compact {
-  margin-bottom: 72px;
+  margin-bottom: 34px;
+}
+
+.section-heading.label-only {
+  display: block;
 }
 
 .research-path {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  margin: 88px 0 0;
+  margin: 42px 0 0;
   padding: 0;
   border-top: 1px solid var(--ink);
   list-style: none;
@@ -598,7 +592,7 @@ a {
   margin-bottom: 28px;
 }
 
-.more-publications-list p {
+.more-publication-item {
   display: grid;
   grid-template-columns: 64px 1fr 170px;
   gap: 20px;
@@ -608,10 +602,30 @@ a {
   font-size: 0.82rem;
 }
 
-.more-publications-list span,
-.more-publications-list em {
+.more-publication-item > span,
+.more-publication-item > em {
   color: var(--muted);
   font-style: normal;
+}
+
+.more-publication-title {
+  display: block;
+  line-height: 1.35;
+}
+
+.more-authors {
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 0.74rem;
+  line-height: 1.55;
+}
+
+.more-authors .self-author {
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--blue) 10%, transparent);
+  color: var(--blue);
+  font-weight: 800;
 }
 
 .text-link {
@@ -764,7 +778,7 @@ a {
     gap: 24px;
   }
 
-  .section-heading > p:last-child {
+  .section-heading > .section-summary {
     grid-column: 1;
     margin-top: 0;
   }
@@ -811,21 +825,12 @@ a {
     grid-column: 1;
   }
 
-  .more-publications-list p {
+  .more-publication-item {
     grid-template-columns: 48px 1fr;
   }
 
-  .more-publications-list em {
+  .more-publication-item > em {
     grid-column: 2;
-  }
-
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .about-notes > div {
-    grid-template-columns: 1fr;
-    gap: 8px;
   }
 
   .contact-section h2 br {
