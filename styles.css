@@ -266,47 +266,48 @@ a {
   box-shadow: var(--shadow);
 }
 
-.monogram {
+.profile-photo-wrap {
   position: relative;
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
+  display: grid;
   height: 315px;
   padding: 24px;
   overflow: hidden;
   background: var(--blue);
-  color: var(--lime);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(7rem, 13vw, 12rem);
-  letter-spacing: -0.16em;
-  line-height: 0.68;
+  place-items: center;
 }
 
-.monogram::before,
-.monogram::after {
+.profile-photo-wrap::before,
+.profile-photo-wrap::after {
   position: absolute;
   border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: 50%;
   content: "";
 }
 
-.monogram::before {
+.profile-photo-wrap::before {
   top: -60px;
   right: -40px;
   width: 210px;
   height: 210px;
 }
 
-.monogram::after {
+.profile-photo-wrap::after {
   bottom: -45px;
   left: 34%;
   width: 120px;
   height: 120px;
 }
 
-.monogram span {
+.profile-photo {
   position: relative;
   z-index: 1;
+  display: block;
+  width: min(82%, 245px);
+  height: auto;
+  border: 6px solid var(--lime);
+  border-radius: 50%;
+  box-shadow: 0 18px 42px rgba(14, 29, 77, 0.28);
+  object-fit: cover;
 }
 
 .hero-card-body {
@@ -514,7 +515,7 @@ a {
   color: #1f160f;
 }
 
-.badge-soft {
+.badge-authorship {
   border-color: var(--lime);
   background: var(--lime);
   color: #1c261e;
@@ -723,7 +724,7 @@ a {
     grid-template-columns: 0.85fr 1fr;
   }
 
-  .monogram {
+  .profile-photo-wrap {
     height: 100%;
     min-height: 260px;
   }
@@ -796,7 +797,7 @@ a {
     display: block;
   }
 
-  .monogram {
+  .profile-photo-wrap {
     min-height: 280px;
   }
 
