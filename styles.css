@@ -530,12 +530,6 @@ a {
   color: var(--bg);
 }
 
-.venue-kdd {
-  border-color: var(--blue);
-  background: var(--blue);
-  color: #fff;
-}
-
 .badge {
   border-color: var(--orange);
   background: var(--orange);
