@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Anjie Qiao — PhD student at Sun Yat-sen University working on generative AI for molecular discovery, virtual screening, retrosynthesis, and structure-based drug design."
+    />
+    <meta name="theme-color" content="#f4f2eb" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Anjie Qiao · Generative AI for Molecular Discovery" />
+    <meta
+      property="og:description"
+      content="Research in virtual screening, retrosynthesis, structure-based optimization, and AI-assisted drug discovery."
+    />
+    <meta name="twitter:card" content="summary" />
+    <title>Anjie Qiao · Generative AI for Molecular Discovery</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <a class="wordmark" href="#top" aria-label="Anjie Qiao, home">
+        <span class="wordmark-mark" aria-hidden="true">AQ</span>
+        <span>Anjie Qiao</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme">
+        <span aria-hidden="true" data-theme-icon>◐</span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> PhD Student · Sun Yat-sen University</p>
+          <h1 id="hero-title">Generative AI<br />for <em>Molecular Discovery.</em></h1>
+          <p class="hero-lede">
+            I build generative and representation learning methods that connect molecular screening,
+            synthesis planning, structure-based optimization, and real-world drug discovery.
+          </p>
+          <div class="hero-actions" aria-label="Profile links">
+            <a class="button button-primary" href="#publications">Explore selected work <span aria-hidden="true">↘</span></a>
+            <a
+              class="button button-secondary"
+              href="https://scholar.google.com/citations?user=6qZpqWoAAAAJ&hl=en"
+              target="_blank"
+              rel="noreferrer"
+            >Google Scholar <span aria-hidden="true">↗</span></a>
+            <a
+              class="button button-secondary"
+              href="https://github.com/anjie-qiao"
+              target="_blank"
+              rel="noreferrer"
+            >GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Anjie Qiao profile summary">
+          <div class="monogram" aria-hidden="true">
+            <span>A</span><span>Q</span>
+          </div>
+          <div class="hero-card-body">
+            <p class="small-label">Current focus</p>
+            <p class="focus-line">AI for Science</p>
+            <div class="topic-list" aria-label="Research topics">
+              <span>Generative modeling</span>
+              <span>Drug discovery</span>
+              <span>Graph learning</span>
+              <span>Structural biology</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="signal-strip" aria-label="Research highlights">
+        <div><strong>4</strong><span>Featured studies</span></div>
+        <div><strong>2</strong><span>Oral presentations</span></div>
+        <div><strong>KDD · AAAI</strong><span>First-author oral papers</span></div>
+        <div><strong>AI × Drug Discovery</strong><span>Research throughline</span></div>
+      </section>
+
+      <section class="section research-section" id="research" aria-labelledby="research-title">
+        <div class="section-heading">
+          <p class="section-index">01 / Research</p>
+          <h2 id="research-title">From representation<br />to therapeutic insight.</h2>
+          <p>
+            My work follows the full molecular discovery loop: finding promising binders, planning how to make them,
+            improving their structures, and collaborating with domain scientists to validate useful hypotheses.
+          </p>
+        </div>
+
+        <ol class="research-path">
+          <li>
+            <span class="path-number">01</span>
+            <div>
+              <h3>Screen</h3>
+              <p>Learn interaction-aware protein–ligand representations for scalable and generalizable virtual screening.</p>
+            </div>
+          </li>
+          <li>
+            <span class="path-number">02</span>
+            <div>
+              <h3>Synthesize</h3>
+              <p>Generate plausible retrosynthetic routes by retrieving chemically relevant structural evidence.</p>
+            </div>
+          </li>
+          <li>
+            <span class="path-number">03</span>
+            <div>
+              <h3>Optimize</h3>
+              <p>Use pocket geometry and expert knowledge to guide 3D molecular generation toward better candidates.</p>
+            </div>
+          </li>
+          <li>
+            <span class="path-number">04</span>
+            <div>
+              <h3>Discover</h3>
+              <p>Combine computational screening, generative optimization, and experiments to advance real inhibitors.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section publications-section" id="publications" aria-labelledby="publications-title">
+        <div class="section-heading compact">
+          <p class="section-index">02 / Selected publications</p>
+          <h2 id="publications-title">The work that defines<br />my research direction.</h2>
+        </div>
+
+        <div class="publication-list">
+          <article class="publication featured-publication">
+            <div class="publication-meta">
+              <span class="venue venue-kdd">KDD 2026</span>
+              <span class="badge">Oral</span>
+              <span>First author</span>
+            </div>
+            <div class="publication-content">
+              <p class="publication-number">01</p>
+              <div>
+                <h3>BindCLIP: A Unified Contrastive-Generative Representation Learning Framework for Virtual Screening</h3>
+                <p>
+                  A unified framework that uses pocket-conditioned pose generation to teach contrastive embeddings
+                  fine-grained binding interactions, improving out-of-distribution virtual screening.
+                </p>
+                <p class="authors"><strong>Anjie Qiao</strong>, Zhen Wang, Yaliang Li, Jiahua Rao, Yuedong Yang</p>
+              </div>
+            </div>
+            <div class="publication-actions">
+              <a
+                class="publication-link"
+                href="https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=6qZpqWoAAAAJ&citation_for_view=6qZpqWoAAAAJ:WF5omc3nYNoC"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Open BindCLIP publication"
+              >Paper <span aria-hidden="true">↗</span></a>
+              <a class="publication-link" href="https://github.com/anjie-qiao/BindCLIP" target="_blank" rel="noreferrer">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="publication">
+            <div class="publication-meta">
+              <span class="venue">AAAI 2025</span>
+              <span class="badge">Oral</span>
+              <span>First author</span>
+            </div>
+            <div class="publication-content">
+              <p class="publication-number">02</p>
+              <div>
+                <h3>Advancing Retrosynthesis with Retrieval-Augmented Graph Generation</h3>
+                <p>
+                  A retrieval-augmented graph generation approach that brings structurally relevant molecular evidence
+                  into template-free retrosynthesis instead of generating reactants entirely from scratch.
+                </p>
+                <p class="authors"><strong>Anjie Qiao</strong>, Zhen Wang, Jiahua Rao, Yuedong Yang, Zhewei Wei</p>
+              </div>
+            </div>
+            <div class="publication-actions">
+              <a
+                class="publication-link"
+                href="https://ojs.aaai.org/index.php/AAAI/article/view/34203"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Open retrieval-augmented retrosynthesis publication"
+              >Paper <span aria-hidden="true">↗</span></a>
+              <a class="publication-link" href="https://github.com/anjie-qiao/RARB" target="_blank" rel="noreferrer">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="publication">
+            <div class="publication-meta">
+              <span class="venue">Nucleic Acids Research · 2026</span>
+              <span class="badge badge-soft">Equal contribution</span>
+            </div>
+            <div class="publication-content">
+              <p class="publication-number">03</p>
+              <div>
+                <h3>Discovery of a Triple-Site Inhibitor Targeting Bacterial Methionyl-tRNA Synthetase</h3>
+                <p>
+                  An end-to-end drug discovery study combining repurposing screens and generative AI-assisted optimization
+                  to identify a triple-site inhibitor against a bacterial target.
+                </p>
+                <p class="authors">Jingtian Su*, <strong>Anjie Qiao*</strong>, Weifeng Huang, et al.</p>
+              </div>
+            </div>
+            <div class="publication-actions">
+              <a
+                class="publication-link"
+                href="https://academic.oup.com/nar/article-abstract/54/9/gkag488/8687149"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Open Nucleic Acids Research publication"
+              >Paper <span aria-hidden="true">↗</span></a>
+              <a class="publication-link" href="https://github.com/anjie-qiao/DiffDeCIG" target="_blank" rel="noreferrer">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="publication">
+            <div class="publication-meta">
+              <span class="venue">Briefings in Bioinformatics · 2025</span>
+              <span>First author</span>
+            </div>
+            <div class="publication-content">
+              <p class="publication-number">04</p>
+              <div>
+                <h3>A 3D Pocket-Aware Lead Optimization Model with Knowledge Guidance</h3>
+                <p>
+                  A structure-based diffusion model that combines binding-pocket context with knowledge guidance for lead
+                  optimization, applied to the discovery of new glutaminyl cyclase inhibitors.
+                </p>
+                <p class="authors"><strong>Anjie Qiao</strong>, Yuting Chen, Junjie Xie, Weifeng Huang, et al.</p>
+              </div>
+            </div>
+            <a
+              class="publication-link"
+              href="https://academic.oup.com/bib/article-abstract/26/4/bbaf345/8203558"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open Briefings in Bioinformatics publication"
+            >View paper <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+
+        <details class="more-publications">
+          <summary>More publications <span aria-hidden="true">＋</span></summary>
+          <div class="more-publications-list">
+            <p><span>2026</span><strong>DAMPE: Fusing Intrinsic and Extrinsic Information for Protein Function Prediction</strong><em>Information Fusion</em></p>
+            <p><span>2026</span><strong>Design of Synthesizable PROTACs through Synthesis-Constrained Generative Modeling and Reinforcement Learning</strong><em>JACS Au</em></p>
+            <p><span>2026</span><strong>Representation-Guided Discrete Molecular Graph Retrosynthesis</strong><em>arXiv</em></p>
+            <p><span>2026</span><strong>FuseDiff: Symmetry-Preserving Joint Diffusion for Dual-Target Structure-Based Drug Design</strong><em>arXiv</em></p>
+            <p><span>2025</span><strong>Composable Score-Based Graph Diffusion Model for Multi-Conditional Molecular Generation</strong><em>arXiv</em></p>
+            <p><span>2019</span><strong>Therapeutic Mechanisms of Persicae Semen towards Healing Processes</strong><em>IEEE BIBM</em></p>
+          </div>
+          <a
+            class="text-link"
+            href="https://scholar.google.com/citations?user=6qZpqWoAAAAJ&hl=en"
+            target="_blank"
+            rel="noreferrer"
+          >Complete list on Google Scholar <span aria-hidden="true">↗</span></a>
+        </details>
+      </section>
+
+      <section class="section about-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-index">03 / About</p>
+          <h2 id="about-title">Computational methods,<br />grounded in scientific questions.</h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-lede">
+            I am a PhD student at Sun Yat-sen University. My research sits at the intersection of machine learning,
+            molecular modeling, and drug discovery, with a focus on generative models that remain useful beyond benchmark
+            performance.
+          </p>
+          <div class="about-notes">
+            <div>
+              <p class="small-label">Affiliation</p>
+              <p>Sun Yat-sen University<br />Guangzhou, China</p>
+            </div>
+            <div>
+              <p class="small-label">Research interests</p>
+              <p>AI for Science · Generative Modeling · Drug Discovery · Graph Machine Learning</p>
+            </div>
+            <div>
+              <p class="small-label">Open to</p>
+              <p>Research collaborations, academic conversations, and opportunities in AI for Science.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <p class="section-index">04 / Contact</p>
+        <h2 id="contact-title">Let’s turn scientific<br />questions into models.</h2>
+        <p>For research conversations, collaborations, or opportunities, the best place to start is an email.</p>
+        <div class="contact-actions">
+          <a class="button button-light" href="mailto:qiaoanj@mail2.sysu.edu.cn">qiaoanj@mail2.sysu.edu.cn <span aria-hidden="true">↗</span></a>
+          <a
+            class="button button-ghost"
+            href="https://scholar.google.com/citations?user=6qZpqWoAAAAJ&hl=en"
+            target="_blank"
+            rel="noreferrer"
+          >Google Scholar</a>
+          <a class="button button-ghost" href="https://github.com/anjie-qiao" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span data-year></span> Anjie Qiao</p>
+      <p>Generative AI for molecular discovery.</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

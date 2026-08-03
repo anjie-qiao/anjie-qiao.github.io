@@ -1,0 +1,11 @@
+# Local research and temporary files
+/work/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local server logs
+*.log
